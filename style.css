@@ -1,0 +1,71 @@
+.play2{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 90px;
+    
+}
+.community1{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 70px;
+    text-align: center;
+}
+.contentt{
+    display: flex;
+    justify-content: space-around;
+    margin-left: 50px;
+
+
+}
+.content2{
+    position: absolute;
+    margin-top: 208px;
+    padding-right: 700px;
+}
+.maincontainer{
+    margin-top: 100px;
+}
+.containermain{
+    background-color: #626262;
+    color: white;
+
+}
+.words a{
+    text-decoration: none;
+    list-style: none;
+    color: white;
+}
+.trip{
+    display: flex;
+}
+.trip li{
+
+    list-style: none;
+}
+.under2{
+    display: flex;
+    
+}
+.under2 img{
+    width: 87%;
+}
+.under2 button{
+    margin-top: 50px;
+    width: 125px;
+    padding: 7px;
+    background-color: #0CAE5B;
+    font-size: 15px;
+}
+
+
+
+
+
+.signin1 img{
+    width: 90px;
+    margin-left: 47%;
+    padding-top: 115px;
+}
+.signin{
+
+}
